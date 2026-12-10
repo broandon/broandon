@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Brandon M. Gonzalez, Senior iOS Engineer">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7b5cff"/><stop offset="1" stop-color="#ffb199"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="608" y="32" width="214" height="384" rx="34"/></clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace; }
+      .name { font-size: 40px; font-weight: 800; fill: #1f2328; letter-spacing: -0.5px; }
+      .role { font-size: 19px; font-weight: 600; fill: #e8532a; }
+      .sub  { font-size: 15px; fill: #59636e; }
+      .lead { font-size: 17px; fill: #1f2328; font-weight: 500; }
+      .tag  { font-size: 17px; fill: #e8532a; font-weight: 700; opacity: 0;
+              animation: tag 12s infinite both; }
+      @keyframes tag { 0% {opacity:0; transform: translateY(8px)} 3% {opacity:1; transform: translateY(0)}
+                       22% {opacity:1; transform: translateY(0)} 25% {opacity:0; transform: translateY(-8px)} 100% {opacity:0} }
+      .prompt { font-size: 14px; fill: #1a7f37; }
+      .cursor { animation: blink 1s steps(1) infinite; fill: #1a7f37; }
+      @keyframes blink { 50% { opacity: 0 } }
+      .type { animation: type 3.2s steps(26) 0.3s both; }
+      @keyframes type { from { width: 0 } to { width: 230px } }
+      .clock { font-size: 54px; font-weight: 300; fill: #fff; }
+      .date  { font-size: 13px; font-weight: 600; fill: rgba(255,255,255,0.85); }
+      .app { font-size: 8.5px; font-weight: 600; fill: #6b6b75; letter-spacing: 0.4px; }
+      .nt  { font-size: 10.5px; fill: #111114; }
+      .n { opacity: 0; animation: pop 9s infinite both; }
+      @keyframes pop { 0% {opacity:0; transform: translateY(-14px)} 5% {opacity:1; transform: translateY(0)}
+                       70% {opacity:1; transform: translateY(0)} 78% {opacity:0; transform: translateY(0)} 100% {opacity:0} }
+    </style>
+    <clipPath id="typeclip"><rect class="type" x="48" y="318" width="230" height="24"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="438" rx="18" fill="#ffffff" stroke="#c9ccd3" stroke-opacity="0.5"/>
+
+  <text x="48" y="120" class="name">Brandon M. Gonzalez</text>
+  <text x="48" y="156" class="role">Senior iOS Engineer · Android · AI native</text>
+  <text x="48" y="186" class="sub">7+ years shipping · 4+ in regulated fintech · Mexico City Area</text>
+  <text x="48" y="236" class="lead">I build apps that</text>
+  <text x="48" y="262" class="tag" style="animation-delay:0s">feel native down to the physics.</text><text x="48" y="262" class="tag" style="animation-delay:3s">pass compliance on the first try.</text><text x="48" y="262" class="tag" style="animation-delay:6s">ship on Fridays. Responsibly.</text><text x="48" y="262" class="tag" style="animation-delay:9s">run on iOS and Android.</text>
+
+  <g clip-path="url(#typeclip)"><text x="48" y="336" class="mono prompt">$ claude --ship-it --review</text></g>
+  <rect x="270" y="323" width="9" height="17" class="cursor"/>
+
+  <rect x="600" y="24" width="230" height="400" rx="42" fill="#e9e9ee" stroke="#c9ccd3" stroke-width="2"/>
+  <g clip-path="url(#screen)">
+    <rect x="608" y="32" width="214" height="384" fill="url(#wall)"/>
+    <rect x="677.0" y="42" width="76" height="22" rx="11" fill="#000"/>
+    <text x="715.0" y="94" class="date" text-anchor="middle">Today · Ship day</text>
+    <text x="715.0" y="148" class="clock" text-anchor="middle">9:41</text>
+    
+  <g class="n" style="animation-delay:0.6s">
+    <rect x="610" y="164" width="210" height="50" rx="14" fill="rgba(255,255,255,0.86)"/>
+    <rect x="620" y="175" width="28" height="28" rx="7" fill="#ff375f"/>
+    <text x="634" y="194" font-size="14" text-anchor="middle">🏆</text>
+    <text x="656" y="180" class="app">FITRIVALS</text>
+    <text x="812" y="180" class="app" text-anchor="end">now</text>
+    <text x="656" y="194" class="nt">Brandon is beating you by</text>
+    <text x="656" y="207" class="nt">2,140 steps. Respond.</text>
+  </g>
+  <g class="n" style="animation-delay:2.0s">
+    <rect x="610" y="222" width="210" height="50" rx="14" fill="rgba(255,255,255,0.86)"/>
+    <rect x="620" y="233" width="28" height="28" rx="7" fill="#5e5ce6"/>
+    <text x="634" y="252" font-size="14" text-anchor="middle">🎬</text>
+    <text x="656" y="238" class="app">STRUCK</text>
+    <text x="812" y="238" class="app" text-anchor="end">now</text>
+    <text x="656" y="252" class="nt">You scratched off a title.</text>
+    <text x="656" y="265" class="nt">Your AI overview is ready.</text>
+  </g>
+  <g class="n" style="animation-delay:3.4s">
+    <rect x="610" y="280" width="210" height="50" rx="14" fill="rgba(255,255,255,0.86)"/>
+    <rect x="620" y="291" width="28" height="28" rx="7" fill="#30d158"/>
+    <text x="634" y="310" font-size="14" text-anchor="middle">🪪</text>
+    <text x="656" y="296" class="app">AFOREMOVIL</text>
+    <text x="812" y="296" class="app" text-anchor="end">now</text>
+    <text x="656" y="310" class="nt">Identity verified on device.</text>
+    <text x="656" y="323" class="nt">No branch visit. 70,000+ times.</text>
+  </g>
+  <g class="n" style="animation-delay:4.799999999999999s">
+    <rect x="610" y="338" width="210" height="50" rx="14" fill="rgba(255,255,255,0.86)"/>
+    <rect x="620" y="349" width="28" height="28" rx="7" fill="#d97757"/>
+    <text x="634" y="368" font-size="14" text-anchor="middle">✳</text>
+    <text x="656" y="354" class="app">CLAUDE CODE</text>
+    <text x="812" y="354" class="app" text-anchor="end">now</text>
+    <text x="656" y="368" class="nt">4 agents finished.</text>
+    <text x="656" y="381" class="nt">0 merged without review.</text>
+  </g>
+    <rect x="665.0" y="402" width="100" height="4" rx="2" fill="rgba(255,255,255,0.8)"/>
+  </g>
+</svg>
